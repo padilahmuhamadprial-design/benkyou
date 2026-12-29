@@ -310,102 +310,8 @@ body[data-theme="dark"] .sh-card{background:linear-gradient(120deg,#334155,#1453
 .sh-wave{width:100%;height:110px;background:#052e16;border-radius:18px;display:block}
 .sh-summary{background:var(--shcard);border:1px solid var(--shline);border-radius:18px;padding:14px;margin:14px 0;text-align:left}
 .sh-summary h3{margin:0 0 8px}.sh-summary li{margin:5px 0}
-
-/* ===== sh-visual-ruang: samakan visual Shadowing file unduhan dengan versi ruang ===== */
-body.shadowingfs{background:#fff9f0}
-body.shadowingfs::before,body.shadowingfs::after{display:none}
-body.shadowingfs header{background:#fff9f0;border-bottom-color:transparent;box-shadow:none}
-body.shadowingfs main{max-width:760px;padding:0}
-body.shadowingfs[data-theme="dark"]{background:#172033}
-body.shadowingfs[data-theme="dark"] header{background:#172033}
-@media(prefers-color-scheme:dark){body.shadowingfs:not([data-theme="light"]){background:#172033}body.shadowingfs:not([data-theme="light"]) header{background:#172033}}
-.sh-wrap{margin:0;border-radius:0;box-shadow:none;min-height:calc(100dvh - 130px);padding:24px 18px calc(128px + env(safe-area-inset-bottom,0px))}
-.sh-head{align-items:center}
-.sh-head h2{font-size:clamp(2rem,8vw,2.55rem);font-weight:900}
-.sh-head .sh-sub{font-size:.98rem;margin-top:6px;line-height:1.45}
-.sh-plus{width:60px;height:60px;background:#bbf7d0;color:#166534;font-size:2.2rem;font-weight:600;box-shadow:0 12px 26px rgba(34,197,94,.28)}
-.sh-plus:hover{border-color:transparent;box-shadow:0 14px 30px rgba(34,197,94,.34)}
-.sh-date{font-size:1.06rem;margin:26px 2px 12px;letter-spacing:-.01em}
-.sh-card{gap:16px;border-radius:26px;padding:18px 16px;margin:0 0 14px;min-height:118px;box-shadow:0 12px 30px rgba(31,41,55,.07)}
-.sh-card:hover{border-color:transparent;box-shadow:0 16px 36px rgba(31,41,55,.11)}
-.sh-card .sh-t{font-size:1.09rem;line-height:1.38}
-.sh-card .sh-m{font-size:.92rem;margin-top:6px}
-.sh-thumb{width:128px;height:84px;border-radius:18px}
-.sh-thumbwrap .sh-dur{right:7px;bottom:7px;border-radius:8px;padding:2px 7px}
-.sh-thumbwrap .sh-vid{left:7px;bottom:7px;width:26px;height:26px}
-.sh-empty{background:var(--shcard);border-radius:24px;padding:34px 20px;margin-top:22px;box-shadow:0 12px 30px rgba(31,41,55,.06)}
-.sh-bottomnav{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom,0px));width:min(520px,calc(100vw - 24px));margin:0;padding:8px;border:0;border-radius:999px;background:#ffffff;box-shadow:0 18px 42px rgba(31,41,55,.20);z-index:30}
-body[data-theme="dark"] .sh-bottomnav{background:#1e293b}
-@media(prefers-color-scheme:dark){body:not([data-theme="light"]) .sh-bottomnav{background:#1e293b}}
-.sh-bottomnav button{padding:9px 4px 8px;gap:2px;font-size:.94rem}
-.sh-bottomnav button:hover{border-color:transparent;box-shadow:none}
-.sh-bottomnav button.on{background:#dcfce7;color:#15803d}
-.sh-bottomnav i{font-size:1.38rem;line-height:1.1}
-.sh-wrap h3{font-size:1.16rem;margin:26px 0 6px;letter-spacing:-.01em}
-.sh-note{color:var(--shmut);font-weight:620;font-size:.93rem;line-height:1.52;margin:6px 0 12px}
-.sh-switch{padding:11px 2px;font-size:.99rem;min-height:54px}
-.sh-switch input[type=checkbox]{appearance:none;-webkit-appearance:none;flex:none;width:52px;height:30px;margin:0;padding:0;border:0;border-radius:999px;background:#ddd2c2;position:relative;cursor:pointer;box-shadow:inset 0 1px 3px rgba(31,41,55,.16)}
-.sh-switch input[type=checkbox]::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(31,41,55,.28);transition:transform .18s ease}
-.sh-switch input[type=checkbox]:checked{background:#22c55e}
-.sh-switch input[type=checkbox]:checked::after{transform:translateX(22px)}
-.sh-switch input[type=range],.sh-seekrow input[type=range]{appearance:none;-webkit-appearance:none;height:6px;border:0;border-radius:999px;background:#bbf7d0;padding:0;cursor:pointer}
-.sh-switch input[type=range]{flex:none;width:150px}
-.sh-switch input[type=range]::-webkit-slider-thumb,.sh-seekrow input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:23px;height:23px;border-radius:50%;background:#22c55e;border:3px solid #fff;box-shadow:0 3px 9px rgba(22,163,74,.45)}
-.sh-switch input[type=range]::-moz-range-thumb,.sh-seekrow input[type=range]::-moz-range-thumb{width:17px;height:17px;border-radius:50%;background:#22c55e;border:3px solid #fff;box-shadow:0 3px 9px rgba(22,163,74,.45)}
-.sh-keyinput{width:100%;padding:14px 16px;border:1px solid var(--shline);border-radius:16px;background:var(--shcard);box-shadow:none}
-.sh-keyrow,.sh-moderow{margin:10px 0}
-.sh-keyrow button,.sh-moderow button{border-radius:16px;padding:12px 10px}
-.sh-keyrow .sh-green{flex:1.25 1 150px}
-.sh-moderow button{flex:1 1 150px;background:var(--shcard);border:1px solid var(--shline)}
-.sh-moderow button.sh-green{border-color:transparent}
-.sh-sheet{border-radius:28px 28px 0 0;padding:16px 20px calc(22px + env(safe-area-inset-bottom,0px));background:#fffdf8}
-body[data-theme="dark"] .sh-sheet{background:#1e293b}
-@media(prefers-color-scheme:dark){body:not([data-theme="light"]) .sh-sheet{background:#1e293b}}
-.sh-dialog .sh-sheet{border-radius:26px}
-.sh-opt{padding:14px 2px}
-.sh-opt .ic{width:50px;height:50px;border-radius:15px}
-.sh-sheet input[type=text],.sh-sheet input[type=password],.sh-sheet textarea{border:1px solid var(--shline,#f1e4d3);border-radius:16px;padding:13px 15px;background:#fff}
-.sh-sheet .row button{border-radius:16px;padding:12px 10px}
-.sh-video{border-radius:22px;box-shadow:0 14px 34px rgba(31,41,55,.14)}
-.sh-controls{border:0;border-radius:24px;padding:12px 14px;background:#ffffff;box-shadow:0 18px 42px rgba(31,41,55,.18)}
-body[data-theme="dark"] .sh-controls{background:#1e293b}
-@media(prefers-color-scheme:dark){body:not([data-theme="light"]) .sh-controls{background:#1e293b}}
-.sh-btnrow button{border-color:transparent;background:#fff9f0;border-radius:16px;padding:10px 4px}
-body[data-theme="dark"] .sh-btnrow button{background:#172033}
-@media(prefers-color-scheme:dark){body:not([data-theme="light"]) .sh-btnrow button{background:#172033}}
-.sh-tools button{border:0;background:#ffffff;box-shadow:0 6px 18px rgba(31,41,55,.08);padding:8px 14px}
-body[data-theme="dark"] .sh-tools button{background:#1e293b}
-@media(prefers-color-scheme:dark){body:not([data-theme="light"]) .sh-tools button{background:#1e293b}}
-.sh-line{border-radius:20px;padding:14px}
-@media(max-width:560px){.sh-wrap{padding:20px 14px calc(124px + env(safe-area-inset-bottom,0px))}.sh-thumb{width:112px;height:78px}.sh-card{padding:16px 14px;min-height:110px}.sh-plus{width:56px;height:56px}.sh-switch input[type=range]{width:132px}}
-
-/* ===== sh-visual-ruang-2: detail halus semua layar Shadowing ===== */
-.sh-card>span:first-child{flex:1;min-width:0}
-.sh-card .sh-t{color:#172033}
-body[data-theme="dark"] .sh-card .sh-t{color:#f8fafc}
-@media(prefers-color-scheme:dark){body:not([data-theme="light"]) .sh-card .sh-t{color:#f8fafc}}
-.sh-head .sh-sub{max-width:30rem}
-.sh-badge{padding:2px 10px}
-.sh-pill{box-shadow:0 10px 24px rgba(31,41,55,.22)}
-.sh-switch span{font-weight:750}
-.sh-switch{border-bottom-color:#f3e7d7}
-.sh-wrap h3:first-of-type{margin-top:22px}
-.sh-opt b{font-weight:850}
-.sh-opt small{line-height:1.4}
-.sh-sheet h3{font-weight:900;letter-spacing:-.01em}
-.sh-counter{font-size:.95rem}
-.sh-undervid{font-size:.95rem;line-height:1.45}
-.sh-nosub h3{font-weight:900}
-.sh-chip{border-radius:12px;padding:6px 9px 5px}
-.sh-line .sh-id{line-height:1.5}
-.sh-seekrow{font-size:.92rem;color:var(--shmut)}
-.sh-btnrow button span{font-size:.8rem}
-.sh-player-top .sh-title{letter-spacing:-.01em}
-.sh-status{border-radius:18px;line-height:1.5}
-.sh-queue{border:0;border-radius:20px;box-shadow:0 12px 30px rgba(31,41,55,.07)}
-.sh-summary{border:0;border-radius:20px;box-shadow:0 12px 30px rgba(31,41,55,.07)}
-.sh-wave{border-radius:20px}
-</style></head><body>
+</style><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#c2367a"><link rel="apple-touch-icon" href="icon-192.png"><script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js"))</script>
+</head><body>
 <header><div class="brand"><div class="logo" onclick="speak('べんきょうする',1,this)" title="Dengarkan: 勉強する" style="cursor:pointer">勉</div><div><h1><ruby>勉強<rt>べんきょう</rt></ruby>する</h1><small>Belajar bahasa Jepang • N5 • N4 • N3 • audio • kaiwa</small></div><div class="headtools"><button class="iconcircle" onclick="toggleSearch()" aria-label="Pencarian" title="Pencarian">🔎</button><button class="iconcircle" onclick="toggleDots()" aria-label="Menu titik tiga" title="Menu">⋮</button></div></div>
 <nav id="nav"></nav>
 <div id="searchPanel" class="dropdown"><input id="globalSearch" type="search" placeholder="🔎 Cari kata / arti / set / situasi…" oninput="globalSearchInput(this.value)"></div>
@@ -721,7 +627,7 @@ function toggleFurigana(){settings.furigana=!settings.furigana;store.set('rbj-se
 function toggleRate(){settings.rate=settings.rate<.8?.92:.62;store.set('rbj-settings',settings);toast(settings.rate<.8?'🐢 Kecepatan audio: lambat':'🐇 Kecepatan audio: normal');render()}
 function knownCount(){return Object.values(progress).filter(v=>v===1).length}
 /* ---------- views ---------- */
-function render(){const keepY=window._scrollTopNext?0:window.scrollY;window._scrollTopNext=false;const keepFlash=(currentSet&&study&&!editing)?(document.querySelector('.flash')?.scrollTop||0):0;document.body.classList.toggle('studyfs',!!(currentSet&&study&&!editing));document.body.classList.toggle('kaiwafs',!!(currentKaiwa&&!editing));document.body.classList.toggle('shadowingfs',view==='shadowing'&&!editing);document.body.classList.toggle('menu-open',!!(dotsOpen||studyDotsOpen||kaiwaDotsOpen));renderNav();syncHeaderPanels();if(editing)return viewEditor();({beranda:viewHome,kosakata:()=>viewSets('Kosakata'),tematik:viewTematik,bunpou:()=>viewSets('Bunpou'),kaiwa:viewKaiwa,shadowing:viewShadowing,saya:viewMine,uji:viewStats,pengaturan:viewSettings}[view]||viewHome)();window.scrollTo({top:keepY});if(currentSet&&study&&!editing){const f=document.querySelector('.flash');if(f)f.scrollTop=keepFlash}}
+function render(){const keepY=window._scrollTopNext?0:window.scrollY;window._scrollTopNext=false;const keepFlash=(currentSet&&study&&!editing)?(document.querySelector('.flash')?.scrollTop||0):0;document.body.classList.toggle('studyfs',!!(currentSet&&study&&!editing));document.body.classList.toggle('kaiwafs',!!(currentKaiwa&&!editing));document.body.classList.toggle('menu-open',!!(dotsOpen||studyDotsOpen||kaiwaDotsOpen));renderNav();syncHeaderPanels();if(editing)return viewEditor();({beranda:viewHome,kosakata:()=>viewSets('Kosakata'),tematik:viewTematik,bunpou:()=>viewSets('Bunpou'),kaiwa:viewKaiwa,shadowing:viewShadowing,saya:viewMine,uji:viewStats,pengaturan:viewSettings}[view]||viewHome)();window.scrollTo({top:keepY});if(currentSet&&study&&!editing){const f=document.querySelector('.flash');if(f)f.scrollTop=keepFlash}}
 function viewHome(){
   const byLevel={};canonicalCards().forEach(c=>{});allSets().forEach(s=>s.cards.forEach(c=>{if(!c.ref)byLevel[s.level]=(byLevel[s.level]||0)+1}));
   app.innerHTML=`  <div class="grid home-grid">
@@ -896,13 +802,13 @@ function shSettingsHTML(){
  ${[['furi','Furigana di atas kanji'],['romaji','Romaji di bawah kata'],['trans','Terjemahan Indonesia']].map(([k,l])=>`<label class="sh-switch"><span>${l}</span><input type="checkbox" ${sh.sub[k]?'checked':''} onchange="sh.sub.${k}=this.checked;shSaveSub();render()"></label>`).join('')}
  <label class="sh-switch"><span>Ukuran huruf subtitle</span><input type="range" min="0.85" max="1.35" step="0.05" value="${sh.sub.font}" oninput="sh.sub.font=+this.value;shSaveSub()" onchange="render()"></label>
  <h3>✨ Gemini (API key saya)</h3>
- <p class="sh-note">Transkrip kualitas tinggi + pembicara terpisah otomatis. Key hanya tersimpan di HP ini dan tidak ikut cadangan/ekspor; audio dikirim langsung ke Google.</p>
- <input type="password" id="shGeminiKey" placeholder="${key?'API key tersimpan — isi untuk mengganti':'Tempel API key Gemini di sini'}" class="sh-keyinput" autocomplete="off">
- <div class="row sh-keyrow"><button class="sh-green" onclick="shSaveGeminiKey()">Simpan key</button><button onclick="shTestGeminiKey(this)">Tes key</button>${key?'<button onclick="shDeleteGeminiKey()">Hapus key</button>':''}</div>
+ <p style="color:var(--shmut);font-weight:650">Untuk transkrip kualitas tinggi + pembicara terpisah otomatis. API key hanya tersimpan di HP ini, tidak dikirim ke server kami dan tidak ikut cadangan/ekspor. Audio dikirim langsung ke Google.</p>
+ <input type="password" id="shGeminiKey" placeholder="${key?'API key tersimpan — isi untuk mengganti':'Tempel API key Gemini di sini'}" style="width:100%" autocomplete="off">
+ <div class="row"><button class="sh-green" onclick="shSaveGeminiKey()">Simpan key</button><button onclick="shTestGeminiKey(this)">Tes key</button>${key?'<button onclick="shDeleteGeminiKey()">Hapus key</button>':''}</div>
  <div id="shGeminiStatus">${key?'<p class="sh-badge">✅ API key tersimpan di HP ini</p>':''}</div>
  <h3>Mode transkrip file unduhan</h3>
- <p class="sh-note">File ini tidak punya server: transkrip cepat, Large-v3 Turbo, dan caption YouTube server hanya di kartu online. Di sini ada Whisper Cepat/Akurat di HP dan Gemini langsung.</p>
- <div class="row sh-moderow"><button class="${sh.whisperMode==='tiny'?'sh-green':''}" onclick="sh.whisperMode='tiny';render()">⚡ Cepat</button>
+ <p style="color:var(--shmut);font-weight:650">File HTML ini tidak punya server, jadi transkrip cepat server, Large-v3 Turbo server, dan caption YouTube server hanya ada di kartu aplikasi online. Di file ini tersedia mode Cepat/Akurat Whisper di HP dan mode Gemini langsung. Video panjang lebih cepat diproses dari kartu aplikasi online.</p>
+ <div class="row"><button class="${sh.whisperMode==='tiny'?'sh-green':''}" onclick="sh.whisperMode='tiny';render()">⚡ Cepat</button>
  <button class="${sh.whisperMode==='base'?'sh-green':''}" onclick="sh.whisperMode='base';render()">🎯 Akurat</button>
  <button class="${sh.whisperMode==='gemini'?'sh-green':''}" onclick="sh.whisperMode='gemini';render()">✨ Gemini + pembicara otomatis</button></div>`;
 }
